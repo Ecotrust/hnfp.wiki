@@ -118,7 +118,16 @@ Host documents, images, maps, articles, tracking, commenting, different content 
 - Progressive Web App. Offline, possible using:
   - App shell model ([https://developers.google.com/web/fundamentals/architecture/app-shell](https://developers.google.com/web/fundamentals/architecture/app-shell))
 - [Offline UX considerations](https://developers.google.com/web/fundamentals/instant-and-offline/offline-ux)
-  ![](https://developers.google.com/web/fundamentals/instant-and-offline/web-storage/)
+  | API | Data Model | Persistence | Browser Support | Transactions | Sync/Async |
+  | --- | ---------- | ----------- | --------------- | ------------ | ---------- |
+  | File system | Byte stream | device | 52% | No | Async |
+  | Local Storage | key/value | device | 93% | No | Sync |
+  | Session Storage | key/value | session | 93% | No | Sync |
+  | Cookies | structured | device | 100% | No | Sync |
+  | WebSQL | structured | device | 77% | Yes | Async |
+  | Cache | key/value | device | 60% | No | Async |
+  | IndexedDB | hybrid | device | 83% | Yes | Async |
+  | cloud storage | byte stream | global | 100% | No | Both |
 - [Notifications API Mozilla](https://developer.mozilla.org/en-US/docs/Web/API/Notifications_API/Using_the_Notifications_API) 
 - [Notifications Standard](https://notifications.spec.whatwg.org/)
 
