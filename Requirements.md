@@ -1,18 +1,20 @@
 Hoonah Native Forest Partnership Requirements
 
-# Intro
+## Intro
 
 Our goal is to create a place for communication, collaboration, and interaction between landowners/managers and the community of Hoonah about land and watershed management.
 
-# Users
+***  
 
-    **Community Member** - non-registered member of Hoonah community  
+## Users
 
-    **Steward** - registered community member  
+- **Community Member** - non-registered member of Hoonah community  
+- **Steward** - registered community member  
+- **Landowner/managers** - Landowners and land managers  
 
-    **Landowner/managers** - Landowners and land managers  
+*** 
 
-# Features
+## Features
 
 #### Key Features
 
