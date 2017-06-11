@@ -4,7 +4,10 @@
 
 ***  
 
-### Resources  
+## Resources  
 
-- [Photo Library](https://www.flickr.com/photos/129958772@N08/albums)
-- [Document Library](https://sites.google.com/ecotrust.org/hnfp/home)
+- [Photo library](https://www.flickr.com/photos/129958772@N08/albums)
+
+- [Document library](https://sites.google.com/ecotrust.org/hnfp/home)
+
+- [Design files in doc/ dir](https://github.com/Ecotrust/HNFP/tree/master/docs)
