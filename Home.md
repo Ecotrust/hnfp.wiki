@@ -11,3 +11,6 @@
 - [Document library](https://sites.google.com/ecotrust.org/hnfp/home)
 
 - [Design files in doc/ dir](https://github.com/Ecotrust/HNFP/tree/master/docs)
+
+- Email address: hostmaster@hoonahstewards.net  
+
