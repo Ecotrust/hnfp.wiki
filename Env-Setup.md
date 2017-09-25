@@ -1,9 +1,5 @@
 ## ToDo
 
-Install:
-* [Proj4](https://docs.djangoproject.com/en/1.11/ref/contrib/gis/install/geolibs/#proj4) . 
-
-* may not be required
 
 ## Note: 
 
