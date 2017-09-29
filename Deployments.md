@@ -9,3 +9,9 @@
   - `python manage.py compress`
   - `sudo service uwsgi restart`
   - `sudo service nginx restart`
+
+
+### Postgres 
+
+`su -u username`
+`psql -d database`
