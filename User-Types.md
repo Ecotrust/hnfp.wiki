@@ -1,0 +1,5 @@
+ - Community Member - non-registered member of Hoonah community [anonymous]
+ - Steward - registered community member [Author]
+ - Landowner/managers - Landowners and land managers [Author]
+ - *advisory counsel [editor]* ?
+ - admin
