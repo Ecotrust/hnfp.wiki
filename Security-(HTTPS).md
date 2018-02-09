@@ -42,6 +42,8 @@ sudo service nginx reload
 7. Set up CRON job to renew cert, because certs obtained through let's encrypt expire every 3 months
 
 ## Renew HTTPS certificates manually:  
+
+> If cert won't renew see https://github.com/certbot/certbot/issues/5405#issuecomment-356498627  
  
 ***Assumes*** *NGINX + Ubuntu 14.04 on AWS*  
 
