@@ -12,6 +12,7 @@ A PWA must register a SW. A SW is a JS file. Some bullets (mostly from [mozilla]
 
 ### SW Registration
 registered in `extra_head.html` inside `{% block extra_head %}`
+*note: in v1 the sw is set in offline.js*
 
 ## Manifest
 A json file (manifest.json) that:
