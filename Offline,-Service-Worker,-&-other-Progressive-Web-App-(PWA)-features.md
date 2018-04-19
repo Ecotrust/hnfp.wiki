@@ -25,6 +25,7 @@ A json file (manifest.json) that:
 To edit SW:
   - make changes to sw.js
   - install workbox `npm install workbox-cli --global` if you don't have it
+  - navigate to the parent directory of the application (*i.e.*, parent dir of marineplanner-core  `/Users/you/project/hoonah/hnfp/`)
   - run `workbox injectManifest marineplanner-core/apps/hnfp/hnfp/workbox-config.js` 
     - workbox uses the settings in workbox-config.js to compile assests to be precached into the file sw.min.js
 
