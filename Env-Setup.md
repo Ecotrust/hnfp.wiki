@@ -1,4 +1,8 @@
-## ToDo
+1. [Deploy](https://github.com/Ecotrust/hnfp/wiki/Deployments/)
+2. ...
+3. add survey through django admin so that the survey object has an index to look for.
+    - /admin/hnfp/survey/
+    - just give the survey a name. no need to add any questions.
 
 
 ## Note: 
