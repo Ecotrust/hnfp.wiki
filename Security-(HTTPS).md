@@ -53,7 +53,7 @@ https://loune.net/2016/01/https-with-lets-encrypt-ssl-and-nginx/
    cd /home/ubuntu/
    ```
 3. ```
-   ./certbot-auto renew`
+   ./certbot-auto renew
    ```
 
 > If cert won't renew see https://github.com/certbot/certbot/issues/5405#issuecomment-356498627 
