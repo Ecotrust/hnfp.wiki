@@ -40,22 +40,20 @@ sudo service nginx reload
 ```
 
 7. Set up CRON job to renew cert, because certs obtained through let's encrypt expire every 3 months
+https://loune.net/2016/01/https-with-lets-encrypt-ssl-and-nginx/
 
-## Renew HTTPS certificates manually:  
+## Renew HTTPS certificates manually:    
 
-> If cert won't renew see https://github.com/certbot/certbot/issues/5405#issuecomment-356498627  
- 
-***Assumes*** *NGINX + Ubuntu 14.04 on AWS*  
+1. ssh into server and activate the environment
+   ```
+   ssh hoonah
+   source /usr/local/apps/marineplanner-core/env/bin/activate
+   ```
+2. ```
+   cd /home/ubuntu/
+   ```
+3. ```
+   ./certbot-auto renew`
+   ```
 
-The cert uses the 'standalone' installation plugin. Because of this the ports `:80` and `:443` must be available for the renew to work. When the AWS instance for Hoonah is running nginx is listening on ports `:80` and `:443`. One option to stop nginx from listening during the renew process is:
-  1. `ssh` into Hoonah AWS
-  2. `vim /etc/nginx/sites-enabled/hoonah`
-  3. comment out the lines for listening on ports `:80` and `:443`
-  4. write and quit
-  5. `cd ~/`
-  6. `./certbot-auto renew --dry-run` if the dry run is without error then `./certbot-auto renew`
-  7. `vim /etc/nginx/sites-enabled/hoonah`
-  8. uncomment the listening lines for ports `:80` and `:443`
-  9. restart nginx server
-
-HTTPS cert should be updated to auto-renew and use 'webroot' plugin instead of 'standalone'
+> If cert won't renew see https://github.com/certbot/certbot/issues/5405#issuecomment-356498627 
