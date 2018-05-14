@@ -1,4 +1,4 @@
-Deleted this 'hack' from madrona-features urls.py:
+### Deleted this 'hack' from madrona-features urls.py:
 
 ```
 
@@ -21,3 +21,10 @@ django.contrib.gis.forms.widgets.OSMWidget.Media.js = (
 # End hack
 # ============================================================================
 ```
+
+
+***
+
+### Photo Uploads
+
+photo uploads may not work in local environment
